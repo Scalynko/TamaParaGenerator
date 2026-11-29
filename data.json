@@ -4,9 +4,10 @@
       "Name": "BABYMARUTCHI",
       "Id": 1001,
       "Stage": 2,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -21,9 +22,10 @@
       "Name": "LAND KID",
       "Id": 2002,
       "Stage": 3,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -38,9 +40,10 @@
       "Name": "WATER KID",
       "Id": 2003,
       "Stage": 3,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -55,9 +58,10 @@
       "Name": "SKY KID",
       "Id": 2004,
       "Stage": 3,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         1,
@@ -72,9 +76,10 @@
       "Name": "FOREST KID",
       "Id": 2069,
       "Stage": 3,
-	  "IsWave1": true,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         1,
@@ -89,9 +94,10 @@
       "Name": "TROPICAL KID",
       "Id": 2091,
       "Stage": 3,
-	  "IsWave1": true,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         1,
@@ -106,9 +112,10 @@
       "Name": "FROZEN KID",
       "Id": 2113,
       "Stage": 3,
-	  "IsWave1": true,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         1,
@@ -120,12 +127,49 @@
       ]
     },
     {
+      "Name": "GALAXY KID",
+      "Id": 2135,
+      "Stage": 3,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        32
+      ],
+      "MouthPos": [
+        0,
+        32
+      ]
+    },
+    {
+      "Name": "MARUTCHI",
+      "Id": 2178,
+      "Stage": 3,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        29
+      ],
+      "MouthPos": [
+        0,
+        31
+      ]
+    },
+    {
       "Name": "ROAR YOUNG",
       "Id": 3005,
       "Stage": 4,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -140,9 +184,10 @@
       "Name": "TODDLE YOUNG",
       "Id": 3006,
       "Stage": 4,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -157,9 +202,10 @@
       "Name": "LICK YOUNG",
       "Id": 3007,
       "Stage": 4,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -1,
@@ -174,9 +220,10 @@
       "Name": "SPROUT YOUNG",
       "Id": 3008,
       "Stage": 4,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -191,9 +238,10 @@
       "Name": "GLIDE YOUNG",
       "Id": 3009,
       "Stage": 4,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -3,
@@ -208,9 +256,10 @@
       "Name": "LEAP YOUNG",
       "Id": 3010,
       "Stage": 4,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -3,
@@ -225,9 +274,10 @@
       "Name": "PADDLE YOUNG",
       "Id": 3011,
       "Stage": 4,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -3,
@@ -242,9 +292,10 @@
       "Name": "FLOAT YOUNG",
       "Id": 3012,
       "Stage": 4,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -259,9 +310,10 @@
       "Name": "FLAP YOUNG",
       "Id": 3013,
       "Stage": 4,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -273,12 +325,13 @@
       ]
     },
     {
-      "Name": "CHIRP YOUNG",
+      "Name": "CHIRP  YOUNG",
       "Id": 3014,
       "Stage": 4,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -293,9 +346,10 @@
       "Name": "BUMBLE YOUNG",
       "Id": 3015,
       "Stage": 4,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -1,
@@ -310,9 +364,10 @@
       "Name": "ROCKY YOUNG",
       "Id": 3016,
       "Stage": 4,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         1,
@@ -327,9 +382,10 @@
       "Name": "FOREST ROAR YOUNG",
       "Id": 3070,
       "Stage": 4,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -344,9 +400,10 @@
       "Name": "FOREST TODDLE YOUNG",
       "Id": 3071,
       "Stage": 4,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -361,9 +418,10 @@
       "Name": "FOREST CHIRP YOUNG",
       "Id": 3072,
       "Stage": 4,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -378,9 +436,10 @@
       "Name": "FOREST SPROUT YOUNG",
       "Id": 3073,
       "Stage": 4,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -395,9 +454,10 @@
       "Name": "TROPICAL ROAR YOUNG",
       "Id": 3092,
       "Stage": 4,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -412,9 +472,10 @@
       "Name": "TROPICAL TODDLE YOUNG",
       "Id": 3093,
       "Stage": 4,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -429,9 +490,10 @@
       "Name": "TROPICAL LICK YOUNG",
       "Id": 3094,
       "Stage": 4,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -1,
@@ -446,9 +508,10 @@
       "Name": "TROPICAL SPROUT YOUNG",
       "Id": 3095,
       "Stage": 4,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -463,9 +526,10 @@
       "Name": "FROZEN ROAR YOUNG",
       "Id": 3114,
       "Stage": 4,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -480,9 +544,10 @@
       "Name": "FROZEN TODDLE YOUNG",
       "Id": 3115,
       "Stage": 4,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -497,9 +562,10 @@
       "Name": "FROZEN GLIDE YOUNG",
       "Id": 3116,
       "Stage": 4,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -3,
@@ -514,9 +580,10 @@
       "Name": "FROZEN FLOAT YOUNG",
       "Id": 3117,
       "Stage": 4,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -528,12 +595,157 @@
       ]
     },
     {
+      "Name": "PIKO YOUNG",
+      "Id": 3136,
+      "Stage": 4,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        32
+      ],
+      "MouthPos": [
+        0,
+        32
+      ]
+    },
+    {
+      "Name": "SLITHR YOUNG",
+      "Id": 3137,
+      "Stage": 4,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        29
+      ],
+      "MouthPos": [
+        0,
+        32
+      ]
+    },
+    {
+      "Name": "ORBIT YOUNG",
+      "Id": 3138,
+      "Stage": 4,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        23
+      ],
+      "MouthPos": [
+        0,
+        32
+      ]
+    },
+    {
+      "Name": "MECH YOUNG",
+      "Id": 3139,
+      "Stage": 4,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        25
+      ],
+      "MouthPos": [
+        0,
+        27
+      ]
+    },
+    {
+      "Name": "CURL YOUNG",
+      "Id": 3179,
+      "Stage": 4,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        24
+      ],
+      "MouthPos": [
+        0,
+        32
+      ]
+    },
+    {
+      "Name": "SPARKL YOUNG",
+      "Id": 3180,
+      "Stage": 4,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        17
+      ],
+      "MouthPos": [
+        0,
+        16
+      ]
+    },
+    {
+      "Name": "FLUFFY YOUNG",
+      "Id": 3181,
+      "Stage": 4,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        19
+      ],
+      "MouthPos": [
+        0,
+        21
+      ]
+    },
+    {
+      "Name": "TAMA YOUNG",
+      "Id": 3182,
+      "Stage": 4,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        24
+      ],
+      "MouthPos": [
+        0,
+        29
+      ]
+    },
+    {
       "Name": "BBMARUTCHI",
       "Id": 4017,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -548,9 +760,10 @@
       "Name": "MEOWTCHI",
       "Id": 4018,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -565,9 +778,10 @@
       "Name": "POCHITCHI",
       "Id": 4019,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -1,
@@ -582,9 +796,10 @@
       "Name": "GUMAX",
       "Id": 4020,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         1,
@@ -599,9 +814,10 @@
       "Name": "RATCHI",
       "Id": 4021,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -616,9 +832,10 @@
       "Name": "MAMETCHI",
       "Id": 4022,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -633,9 +850,10 @@
       "Name": "MIMITCHI",
       "Id": 4023,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -650,9 +868,10 @@
       "Name": "MOLMOTCHI",
       "Id": 4024,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         1,
@@ -667,9 +886,10 @@
       "Name": "SHEEPTCHI",
       "Id": 4025,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -684,9 +904,10 @@
       "Name": "SEBIRETCHI",
       "Id": 4026,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -3,
@@ -701,9 +922,10 @@
       "Name": "LEOPATCHI",
       "Id": 4027,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -5,
@@ -718,9 +940,10 @@
       "Name": "ELIZARDOTCHI",
       "Id": 4028,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -735,9 +958,10 @@
       "Name": "HEAVYTCHI",
       "Id": 4029,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -752,9 +976,10 @@
       "Name": "FURAWATCHI",
       "Id": 4030,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -769,9 +994,10 @@
       "Name": "TUSTUSTCHI",
       "Id": 4031,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         1,
@@ -786,9 +1012,10 @@
       "Name": "POTSUNENTCHI",
       "Id": 4032,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -803,9 +1030,10 @@
       "Name": "SHIGEMI-SAN",
       "Id": 4033,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -820,9 +1048,10 @@
       "Name": "IRUKATCHI",
       "Id": 4034,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -837,9 +1066,10 @@
       "Name": "KAMETCHI",
       "Id": 4035,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -854,9 +1084,10 @@
       "Name": "BEAVERTCHI",
       "Id": 4036,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         1,
@@ -871,9 +1102,10 @@
       "Name": "KUJIRATCHI",
       "Id": 4037,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         1,
@@ -888,9 +1120,10 @@
       "Name": "AXOLOPATCHI",
       "Id": 4038,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -905,9 +1138,10 @@
       "Name": "IMORITCHI",
       "Id": 4039,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -5,
@@ -922,9 +1156,10 @@
       "Name": "KAWAZUTCHI",
       "Id": 4040,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -939,9 +1174,10 @@
       "Name": "URUOTCHI",
       "Id": 4041,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -2,
@@ -956,9 +1192,10 @@
       "Name": "TACHUTCHI",
       "Id": 4042,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -973,9 +1210,10 @@
       "Name": "SHARKTCHI",
       "Id": 4043,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -990,9 +1228,10 @@
       "Name": "ANKOTCHI",
       "Id": 4044,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1007,9 +1246,10 @@
       "Name": "OTOTOTCHI",
       "Id": 4045,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1024,9 +1264,10 @@
       "Name": "KURARATCHI",
       "Id": 4046,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1041,9 +1282,10 @@
       "Name": "MENDAKOTCHI",
       "Id": 4047,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1058,9 +1300,10 @@
       "Name": "AMEFURATCHI",
       "Id": 4048,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1075,9 +1318,10 @@
       "Name": "GUSOKUTCHI",
       "Id": 4049,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1092,9 +1336,10 @@
       "Name": "HORHOTCHI",
       "Id": 4050,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1109,9 +1354,10 @@
       "Name": "MONGATCHI",
       "Id": 4051,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1126,9 +1372,10 @@
       "Name": "EAGLETCHI",
       "Id": 4052,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1143,9 +1390,10 @@
       "Name": "BATCHI",
       "Id": 4053,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1160,9 +1408,10 @@
       "Name": "PAPILLOTCHI",
       "Id": 4054,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1177,9 +1426,10 @@
       "Name": "KABUTOTCHI",
       "Id": 4055,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1194,9 +1444,10 @@
       "Name": "TENTOTCHI",
       "Id": 4056,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -1,
@@ -1211,9 +1462,10 @@
       "Name": "HATCHITCHI",
       "Id": 4057,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1228,9 +1480,10 @@
       "Name": "KUCHIPATCHI",
       "Id": 4058,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1245,9 +1498,10 @@
       "Name": "BATATCHI",
       "Id": 4059,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1262,9 +1516,10 @@
       "Name": "PEACOTCHI",
       "Id": 4060,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1279,9 +1534,10 @@
       "Name": "KIWITCHI",
       "Id": 4061,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1296,9 +1552,10 @@
       "Name": "GEMTCHI",
       "Id": 4062,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1313,9 +1570,10 @@
       "Name": "ORETATCHI",
       "Id": 4063,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -9,
@@ -1330,9 +1588,10 @@
       "Name": "ISHIKOROTCHI",
       "Id": 4064,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1347,9 +1606,10 @@
       "Name": "MAGMATCHI",
       "Id": 4065,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1364,9 +1624,10 @@
       "Name": "CHODRACOTCHI",
       "Id": 4066,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -1,
@@ -1381,9 +1642,10 @@
       "Name": "MERMARINTCHI",
       "Id": 4067,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -1,
@@ -1398,9 +1660,10 @@
       "Name": "YAYACORNTCHI",
       "Id": 4068,
       "Stage": 5,
-	  "IsWave1": true,
+      "IsWave1": true,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -1,
@@ -1415,9 +1678,10 @@
       "Name": "FOREST HORHOTCHI",
       "Id": 4074,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1432,9 +1696,10 @@
       "Name": "KONKOTCHI",
       "Id": 4075,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -3,
@@ -1449,9 +1714,10 @@
       "Name": "TIGAOTCHI",
       "Id": 4076,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1466,9 +1732,10 @@
       "Name": "TANOONTCHI",
       "Id": 4077,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -4,
@@ -1483,9 +1750,10 @@
       "Name": "LESSAPANTCHI",
       "Id": 4078,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1500,9 +1768,10 @@
       "Name": "KANOKOTCHI",
       "Id": 4079,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1517,9 +1786,10 @@
       "Name": "SUIGYUTCHI",
       "Id": 4080,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1534,9 +1804,10 @@
       "Name": "PANBOOTCHI",
       "Id": 4081,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1551,9 +1822,10 @@
       "Name": "KACHITCHI",
       "Id": 4082,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1568,9 +1840,10 @@
       "Name": "TOKIPATCHI",
       "Id": 4083,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1585,9 +1858,10 @@
       "Name": "FOREST KUCHIPATCHI",
       "Id": 4084,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1602,9 +1876,10 @@
       "Name": "SPARROTCHI",
       "Id": 4085,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1619,9 +1894,10 @@
       "Name": "SHIITAKETCHI",
       "Id": 4086,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         1,
@@ -1636,9 +1912,10 @@
       "Name": "PEATCHI",
       "Id": 4087,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         1,
@@ -1653,9 +1930,10 @@
       "Name": "NAPPATCHI",
       "Id": 4088,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1670,9 +1948,10 @@
       "Name": "RUSHRADITCHI",
       "Id": 4089,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1687,9 +1966,10 @@
       "Name": "TATSUTCHI",
       "Id": 4090,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": true,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1704,9 +1984,10 @@
       "Name": "TROPICAL MEOWTCHI",
       "Id": 4096,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1721,9 +2002,10 @@
       "Name": "MADILLOTCHI",
       "Id": 4097,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1738,9 +2020,10 @@
       "Name": "TARANTYTCHI",
       "Id": 4098,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1755,9 +2038,10 @@
       "Name": "CROCOTCHI",
       "Id": 4099,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1772,9 +2056,10 @@
       "Name": "TROPICAL MAMETCHI",
       "Id": 4100,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1789,9 +2074,10 @@
       "Name": "PAROROTCHI",
       "Id": 4101,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -1,
@@ -1806,9 +2092,10 @@
       "Name": "TENATCHI",
       "Id": 4102,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1823,9 +2110,10 @@
       "Name": "NAMAKEMOTCHI",
       "Id": 4103,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1840,9 +2128,10 @@
       "Name": "KUIKUITCHI",
       "Id": 4104,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1857,9 +2146,10 @@
       "Name": "POIZUTCHI",
       "Id": 4105,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1874,9 +2164,10 @@
       "Name": "CHAMELEOTCHI",
       "Id": 4106,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -6,
@@ -1891,9 +2182,10 @@
       "Name": "IGUANATCHI",
       "Id": 4107,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1908,9 +2200,10 @@
       "Name": "YASHIKITCHI",
       "Id": 4108,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1925,9 +2218,10 @@
       "Name": "TROPICAL POTSUNENTCHI",
       "Id": 4109,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1942,9 +2236,10 @@
       "Name": "ANANATCHI",
       "Id": 4110,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1959,9 +2254,10 @@
       "Name": "AVOVOTCHI",
       "Id": 4111,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1976,9 +2272,10 @@
       "Name": "MANAPATCHI",
       "Id": 4112,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -1993,9 +2290,10 @@
       "Name": "WOLFTCHI",
       "Id": 4118,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -2,
@@ -2010,9 +2308,10 @@
       "Name": "OKOJOTCHI",
       "Id": 4119,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         1,
@@ -2027,9 +2326,10 @@
       "Name": "POLAKUMATCHI",
       "Id": 4120,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -2044,9 +2344,10 @@
       "Name": "AZARATCHI",
       "Id": 4121,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -2061,9 +2362,10 @@
       "Name": "ICY IRUKATCHI",
       "Id": 4122,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -2078,9 +2380,10 @@
       "Name": "GINJIROTCHI",
       "Id": 4123,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -2095,9 +2398,10 @@
       "Name": "HOPPENTCHI",
       "Id": 4124,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -2112,9 +2416,10 @@
       "Name": "RAKKOTCHI",
       "Id": 4125,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -2129,9 +2434,10 @@
       "Name": "MOOSETCHI",
       "Id": 4126,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -2146,9 +2452,10 @@
       "Name": "LEMMINGTCHI",
       "Id": 4127,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -2163,9 +2470,10 @@
       "Name": "RAICHOTCHI",
       "Id": 4128,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -2180,9 +2488,10 @@
       "Name": "YUKIUSATCHI",
       "Id": 4129,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -2197,9 +2506,10 @@
       "Name": "NERINETCHI",
       "Id": 4130,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -2214,9 +2524,10 @@
       "Name": "DANGOUOTCHI",
       "Id": 4131,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -3,
@@ -2231,9 +2542,10 @@
       "Name": "YAYTYTCHI",
       "Id": 4132,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -2248,9 +2560,10 @@
       "Name": "YUKIRARATCHI",
       "Id": 4133,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         0,
@@ -2265,9 +2578,10 @@
       "Name": "HOBOHORNTCHI",
       "Id": 4134,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": true,
+      "IsNeon": false,
       "IsExternal": false,
       "EyePos": [
         -3,
@@ -2279,12 +2593,877 @@
       ]
     },
     {
-      "Name": "OMARUTCHI",
-      "Id": 4800,
+      "Name": "COSMITCHI",
+      "Id": 4140,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        -2,
+        21
+      ],
+      "MouthPos": [
+        0,
+        20
+      ]
+    },
+    {
+      "Name": "HOSHIMORTCHI",
+      "Id": 4141,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        -6,
+        19
+      ],
+      "MouthPos": [
+        0,
+        20
+      ]
+    },
+    {
+      "Name": "UCHUTCHI",
+      "Id": 4142,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        -1,
+        16
+      ],
+      "MouthPos": [
+        0,
+        21
+      ]
+    },
+    {
+      "Name": "KUMAMUTCHI",
+      "Id": 4143,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        25
+      ],
+      "MouthPos": [
+        0,
+        32
+      ]
+    },
+    {
+      "Name": "UKIUKITCHI",
+      "Id": 4144,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        25
+      ],
+      "MouthPos": [
+        0,
+        21
+      ]
+    },
+    {
+      "Name": "POCHIPOTCHI",
+      "Id": 4145,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        13
+      ],
+      "MouthPos": [
+        0,
+        16
+      ]
+    },
+    {
+      "Name": "TAKONYATCHI",
+      "Id": 4146,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        26
+      ],
+      "MouthPos": [
+        0,
+        28
+      ]
+    },
+    {
+      "Name": "KUMARSTCHI",
+      "Id": 4147,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        18
+      ],
+      "MouthPos": [
+        0,
+        19
+      ]
+    },
+    {
+      "Name": "HANAWATCHI",
+      "Id": 4148,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        19
+      ],
+      "MouthPos": [
+        0,
+        24
+      ]
+    },
+    {
+      "Name": "NAGAREBOTCHI",
+      "Id": 4149,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        17
+      ],
+      "MouthPos": [
+        0,
+        19
+      ]
+    },
+    {
+      "Name": "PLANETCHI",
+      "Id": 4150,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        15
+      ],
+      "MouthPos": [
+        0,
+        19
+      ]
+    },
+    {
+      "Name": "QUEPEALETCHI",
+      "Id": 4151,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        -1,
+        15
+      ],
+      "MouthPos": [
+        0,
+        18
+      ]
+    },
+    {
+      "Name": "MAMEROBOTCHI",
+      "Id": 4152,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        18
+      ],
+      "MouthPos": [
+        0,
+        18
+      ]
+    },
+    {
+      "Name": "UCHUHIKOTCHI",
+      "Id": 4153,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        19
+      ],
+      "MouthPos": [
+        1,
+        24
+      ]
+    },
+    {
+      "Name": "SATELATCHI",
+      "Id": 4154,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        26
+      ],
+      "MouthPos": [
+        0,
+        32
+      ]
+    },
+    {
+      "Name": "PARABOLATCHI",
+      "Id": 4155,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        10
+      ],
+      "MouthPos": [
+        0,
+        16
+      ]
+    },
+    {
+      "Name": "MIMIMIMITCHI",
+      "Id": 4156,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        21
+      ],
+      "MouthPos": [
+        0,
+        24
+      ]
+    },
+    {
+      "Name": "MEMETCHI",
+      "Id": 4183,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        21
+      ],
+      "MouthPos": [
+        0,
+        21
+      ]
+    },
+    {
+      "Name": "FURAWATCHI",
+      "Id": 4184,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        18
+      ],
+      "MouthPos": [
+        0,
+        19
+      ]
+    },
+    {
+      "Name": "MAKIKO",
+      "Id": 4185,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        19
+      ],
+      "MouthPos": [
+        0,
+        20
+      ]
+    },
+    {
+      "Name": "GOZARUTCHI",
+      "Id": 4186,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        18
+      ],
+      "MouthPos": [
+        0,
+        20
+      ]
+    },
+    {
+      "Name": "LOVELITCHI",
+      "Id": 4187,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        20
+      ],
+      "MouthPos": [
+        0,
+        22
+      ]
+    },
+    {
+      "Name": "MELODYTCHI ",
+      "Id": 4188,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        22
+      ],
+      "MouthPos": [
+        0,
+        22
+      ]
+    },
+    {
+      "Name": "MORIRITCHI",
+      "Id": 4189,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        22
+      ],
+      "MouthPos": [
+        0,
+        22
+      ]
+    },
+    {
+      "Name": "KUROMAMETCHI",
+      "Id": 4190,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        20
+      ],
+      "MouthPos": [
+        0,
+        21
+      ]
+    },
+    {
+      "Name": "MILKTCHI",
+      "Id": 4191,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        21
+      ],
+      "MouthPos": [
+        0,
+        21
+      ]
+    },
+    {
+      "Name": "NELIATCHI",
+      "Id": 4192,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        23
+      ],
+      "MouthPos": [
+        0,
+        23
+      ]
+    },
+    {
+      "Name": "UNIMARUTCHI",
+      "Id": 4193,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        23
+      ],
+      "MouthPos": [
+        0,
+        24
+      ]
+    },
+    {
+      "Name": "WEEPTCHI ",
+      "Id": 4194,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        18
+      ],
+      "MouthPos": [
+        0,
+        20
+      ]
+    },
+    {
+      "Name": "FLATOOHTCHI",
+      "Id": 4700,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        16
+      ],
+      "MouthPos": [
+        0,
+        24
+      ]
+    },
+    {
+      "Name": "ZATCHI",
+      "Id": 4701,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        15
+      ],
+      "MouthPos": [
+        0,
+        23
+      ]
+    },
+    {
+      "Name": "SHYONTCHI",
+      "Id": 4702,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        -4,
+        13
+      ],
+      "MouthPos": [
+        -3,
+        17
+      ]
+    },
+    {
+      "Name": "CARBUCLUTCHI",
+      "Id": 4703,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        -1,
+        22
+      ],
+      "MouthPos": [
+        0,
+        22
+      ]
+    },
+    {
+      "Name": "T-RETCHI",
+      "Id": 4704,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        -2,
+        12
+      ],
+      "MouthPos": [
+        0,
+        14
+      ]
+    },
+    {
+      "Name": "PLATYPUTCHI",
+      "Id": 4705,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        -2,
+        8
+      ],
+      "MouthPos": [
+        0,
+        16
+      ]
+    },
+    {
+      "Name": "PLESIOTCHI",
+      "Id": 4706,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        0,
+        5
+      ],
+      "MouthPos": [
+        0,
+        9
+      ]
+    },
+    {
+      "Name": "AMMONOTCHI",
+      "Id": 4707,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        -1,
+        34
+      ],
+      "MouthPos": [
+        0,
+        32
+      ]
+    },
+    {
+      "Name": "PHOENITCHI",
+      "Id": 4708,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        0,
+        19
+      ],
+      "MouthPos": [
+        0,
+        19
+      ]
+    },
+    {
+      "Name": "GRIFFINTCHI",
+      "Id": 4709,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        0,
+        13
+      ],
+      "MouthPos": [
+        0,
+        15
+      ]
+    },
+    {
+      "Name": "PTETCHI",
+      "Id": 4710,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        0,
+        13
+      ],
+      "MouthPos": [
+        0,
+        13
+      ]
+    },
+    {
+      "Name": "KOKOKONCHI",
+      "Id": 4711,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        0,
+        11
+      ],
+      "MouthPos": [
+        0,
+        12
+      ]
+    },
+    {
+      "Name": "QILINTCHI",
+      "Id": 4712,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        0,
+        12
+      ],
+      "MouthPos": [
+        0,
+        12
+      ]
+    },
+    {
+      "Name": "LUVKAPPATCHI",
+      "Id": 4713,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        0,
+        12
+      ],
+      "MouthPos": [
+        0,
+        13
+      ]
+    },
+    {
+      "Name": "KOALABUTCHI",
+      "Id": 4714,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        -1,
+        18
+      ],
+      "MouthPos": [
+        0,
+        17
+      ]
+    },
+    {
+      "Name": "MEERTCHI",
+      "Id": 4715,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        -3,
+        9
+      ],
+      "MouthPos": [
+        -3,
+        13
+      ]
+    },
+    {
+      "Name": "GORIMATCHI",
+      "Id": 4716,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        0,
+        17
+      ],
+      "MouthPos": [
+        0,
+        20
+      ]
+    },
+    {
+      "Name": "MOTHMOTHTCHI",
+      "Id": 4717,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        0,
+        14
+      ],
+      "MouthPos": [
+        0,
+        23
+      ]
+    },
+    {
+      "Name": "YUKITYTCHI",
+      "Id": 4718,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        0,
+        6
+      ],
+      "MouthPos": [
+        0,
+        16
+      ]
+    },
+    {
+      "Name": "OMARUTCHI",
+      "Id": 4719,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": true,
       "EyePos": [
         -5,
@@ -2297,96 +3476,30 @@
     },
     {
       "Name": "POOPTCHI",
-      "Id": 4801,
+      "Id": 4720,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": true,
       "EyePos": [
         0,
-        18
-      ],
-      "MouthPos": [
-        0,
-        19
-      ]
-    },
-    {
-      "Name": "MEERTCHI",
-      "Id": 4802,
-      "Stage": 5,
-	  "IsWave1": false,
-      "IsJade": false,
-      "IsWave3": false,
-      "IsExternal": true,
-      "EyePos": [
-        -3,
-        11
-      ],
-      "MouthPos": [
-        -3,
-        13
-      ]
-    },
-    {
-      "Name": "SHYONTCHI",
-      "Id": 4803,
-      "Stage": 5,
-	  "IsWave1": false,
-      "IsJade": false,
-      "IsWave3": false,
-      "IsExternal": true,
-      "EyePos": [
-        -3,
-        14
-      ],
-      "MouthPos": [
-        -3,
-        17
-      ]
-    },
-    {
-      "Name": "KOALABUTCHI",
-      "Id": 4804,
-      "Stage": 5,
-	  "IsWave1": false,
-      "IsJade": false,
-      "IsWave3": false,
-      "IsExternal": true,
-      "EyePos": [
-        -1,
         19
       ],
       "MouthPos": [
         0,
-        17
-      ]
-    },
-    {
-      "Name": "PLATYPUTCHI",
-      "Id": 4805,
-      "Stage": 5,
-	  "IsWave1": false,
-      "IsJade": false,
-      "IsWave3": false,
-      "IsExternal": true,
-      "EyePos": [
-        -2,
-        8
-      ],
-      "MouthPos": [
-        0,
-        16
+        19
       ]
     },
     {
       "Name": "SHYKUTCHI",
-      "Id": 4806,
+      "Id": 4721,
       "Stage": 5,
-	  "IsWave1": false,
+      "IsWave1": false,
       "IsJade": false,
       "IsWave3": false,
+      "IsNeon": false,
       "IsExternal": true,
       "EyePos": [
         0,
@@ -2395,23 +3508,6 @@
       "MouthPos": [
         0,
         16
-      ]
-    },
-    {
-      "Name": "GORIMATCHI",
-      "Id": 4807,
-      "Stage": 5,
-	  "IsWave1": false,
-      "IsJade": false,
-      "IsWave3": false,
-      "IsExternal": true,
-      "EyePos": [
-        0,
-        17
-      ],
-      "MouthPos": [
-        0,
-        20
       ]
     }
   ],

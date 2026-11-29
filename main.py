@@ -39,6 +39,7 @@ with st.container(border=True):
         opt_include_wave1_charas = st.checkbox('Include Land, Water and Sky characters', True)
         opt_include_jade_charas = st.checkbox('Include Forest characters', True)
         opt_include_wave3_charas = st.checkbox('Include Tropical and Ice characters', True)
+        opt_include_neon_charas = st.checkbox('Include Neon Planets characters', True)
     st.divider()
     with st.container(horizontal=True):
         opt_include_external_eyes = st.checkbox('Include Lab Tama eyes', True)
@@ -71,13 +72,17 @@ def chara_filter(chara):
     if not opt_include_wave1_charas:
         if chara['IsWave1']:
             return False
-            
+
     if not opt_include_jade_charas:
         if chara['IsJade']:
             return False
 
     if not opt_include_wave3_charas:
         if chara['IsWave3']:
+            return False
+
+    if not opt_include_neon_charas:
+        if chara['IsNeon']:
             return False
 
     return True
@@ -143,13 +148,13 @@ selected_body = body_select_slot.selectbox('Body', bodies_list, key='body', form
 selected_eyes = eyes_select_slot.selectbox('Eyes', eyes_list, key='eyes', format_func=selectbox_formatter)
 selected_color = color_select_slot.selectbox('Color', data['Palettes'], key='color', format_func=selectbox_formatter)
 
-# When a box is empty because all the options got deselected 
+# When a box is empty because all the options got deselected
 try:
     key = f'{selected_body['Id']}_{selected_eyes['Id']}_{selected_color['Name']}'
 except TypeError:
     no_tama_found_error.warning("Please re-enable some of the checkboxes and make sure a character is selected in each box.")
     st.stop()
- 
+
 # Generate image
 def generate_image(body, eyes, color):
     with Image.open(os.path.join('images', f'{body['Id']}_body.png')) as body_image, \
