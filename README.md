@@ -22,6 +22,7 @@ You can customize the set of characters that appear in the lists:
 - **Include Forest characters** will include characters only
 available on Jade Forest in the lists.
 - **Include Tropical and Ice characters** will include characters only available on Orange Tropics and White Glacier in the lists.
+- **Include Neon Planets Characters** will include characters only available on Neon Planets in the list.
 - **Include Lab Tama eyes** will include the eyes of the characters
 that you can breed with on Lab Tamas.
 - **Include Lab Tama bodies** will include the bodies of the Lab Tama
@@ -56,6 +57,7 @@ properties:
 - `IsWave1`: is character in the Land, Water, and Sky areas
 - `IsJade`: is character Jade Forest-exclusive
 - `IsWave3`: is character Orange Tropics-exclusive and White Glacier-exclusive
+- `IsNeon`: is character Neon Planets-exclusive
 - `IsExternal`: is character from Lab Tama
 - `EyePos`: an array of two elements, X and Y position of eye sprite relative to
   top left of body sprite. All eye sprites should have the same dimensions.
