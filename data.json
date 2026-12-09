@@ -145,6 +145,24 @@
       ]
     },
     {
+      "Name": "NEWTAMA KID",
+      "Id": 2157,
+      "Stage": 3,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        26
+      ],
+      "MouthPos": [
+        0,
+        30
+      ]
+    },
+    {
       "Name": "MARUTCHI",
       "Id": 2178,
       "Stage": 3,
@@ -660,6 +678,78 @@
       "EyePos": [
         0,
         25
+      ],
+      "MouthPos": [
+        0,
+        27
+      ]
+    },
+    {
+      "Name": "LAND YOUNG",
+      "Id": 3158,
+      "Stage": 4,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        24
+      ],
+      "MouthPos": [
+        0,
+        31
+      ]
+    },
+    {
+      "Name": "WATER YOUNG",
+      "Id": 3159,
+      "Stage": 4,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        -1,
+        30
+      ],
+      "MouthPos": [
+        -1,
+        31
+      ]
+    },
+    {
+      "Name": "SKY YOUNG",
+      "Id": 3160,
+      "Stage": 4,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        31
+      ],
+      "MouthPos": [
+        0,
+        31
+      ]
+    },
+    {
+      "Name": "FOREST YOUNG",
+      "Id": 3161,
+      "Stage": 4,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": true,
+      "IsExternal": false,
+      "EyePos": [
+        0,
+        26
       ],
       "MouthPos": [
         0,
@@ -3504,6 +3594,42 @@
       "EyePos": [
         0,
         12
+      ],
+      "MouthPos": [
+        0,
+        16
+      ]
+    },
+    {
+      "Name": "FALCOTCHI",
+      "Id": 4808,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        0,
+        13
+      ],
+      "MouthPos": [
+        0,
+        15
+      ]
+    },
+    {
+      "Name": "CAMELITCHI",
+      "Id": 4809,
+      "Stage": 5,
+      "IsWave1": false,
+      "IsJade": false,
+      "IsWave3": false,
+      "IsNeon": false,
+      "IsExternal": true,
+      "EyePos": [
+        -1,
+        16
       ],
       "MouthPos": [
         0,
